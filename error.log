@@ -1,0 +1,125 @@
+[20-Feb-2026 03:21:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:21:57 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:23:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:26:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:27:00 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:34 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:39 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:39 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:40 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:40 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:40 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:45 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:46 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:46 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:46 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:48 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:48 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:49 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
+[20-Feb-2026 03:28:49 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'status' in 'where clause' in C:\xampp\htdocs\thelocalhouse\index.php:12
+Stack trace:
+#0 C:\xampp\htdocs\thelocalhouse\index.php(12): mysqli->query('SELECT * FROM g...')
+#1 {main}
+  thrown in C:\xampp\htdocs\thelocalhouse\index.php on line 12
